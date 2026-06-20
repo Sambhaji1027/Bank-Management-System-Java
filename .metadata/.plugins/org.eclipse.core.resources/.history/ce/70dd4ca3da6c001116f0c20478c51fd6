@@ -1,0 +1,30 @@
+package com.braindata.bankmanagement.client;
+
+import com.braindata.bankmanagement.serviceImpl.*;
+import com.braindata.bankmanagement.service.*;
+import java.util.Scanner;
+
+public class Test {
+
+	
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+		Rbi rbi = new Sbi();
+		
+		
+//		rbi.createAccount();
+//		
+//		rbi.displayAllDetails();
+//		
+//		rbi.depositeMoney();
+//		
+//		rbi.withdrawal();
+//		
+//		rbi.balanceCheck();
+
+	}
+
+}
+

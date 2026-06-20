@@ -1,0 +1,5 @@
+package com.braindata.bankmanagement.service;
+
+public interface Rbi {
+
+}

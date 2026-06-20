@@ -1,0 +1,26 @@
+package com.braindata.bankmanagement.serviceImpl;
+import com.braindata.bankmanagement.service.*;
+
+public class Sbi implements Rbi{
+	
+	public void createAccount() {
+		System.out.println("createAccount");
+	}
+	
+	public void displayAllDetails() {
+		
+	}
+	
+	public void depositeMoney( ) {
+		
+	}
+	
+	public void withdrawal() {
+		
+	}
+	
+	public void balanceCheck() {
+		
+	}
+
+}

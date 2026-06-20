@@ -1,0 +1,24 @@
+package com.braindata.bankmanagement.client;
+
+import com.braindata.bankmanagement.serviceImpl.*;
+import com.braindata.bankmanagement.service.*;
+
+public class Test {
+
+	public static void main(String[] args) {
+		
+		Rbi rbi = new Sbi();
+		
+		
+//		rbi.createAccount();
+//		
+//		rbi.displayAllDetails();
+		
+		rbi.depositeMoney();
+		
+		rbi.withdrawal();
+
+	}
+
+}
+

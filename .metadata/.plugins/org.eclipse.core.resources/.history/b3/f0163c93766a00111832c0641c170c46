@@ -1,0 +1,5 @@
+package com.braindata.bankmanagement.model;
+
+public class Account {
+
+}

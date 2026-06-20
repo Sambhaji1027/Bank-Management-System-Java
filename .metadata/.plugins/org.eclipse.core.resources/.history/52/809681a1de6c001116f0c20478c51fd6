@@ -1,0 +1,60 @@
+package com.braindata.bankmanagement.client;
+
+import com.braindata.bankmanagement.serviceImpl.*;
+import com.braindata.bankmanagement.service.*;
+import java.util.Scanner;
+
+public class BankManagementSystem {
+
+	
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+		Rbi rbi = new Sbi();
+		
+		while(true) {
+			System.out.println("Press 1 to Create new account" );
+			System.out.println("Press 2 to Display account details" );
+			System.out.println("Press 3 to Credit money" );
+			System.out.println("Press 4 to Withdraw Money" );
+			System.out.println("Press 5 to Check Balance" );
+			System.out.println("Press 6 to Exit" );
+			
+			
+			int choiceNumber = sc.nextInt();
+			
+			switch (choiceNumber) {
+			case 1 : rbi.createAccount();
+						break;
+			case 2 : rbi.displayAllDetails();
+						break;
+			case 3 : rbi.depositeMoney();
+						break;
+			case 4 : rbi.withdrawal();
+						break;
+			case 5 : rbi.balanceCheck();
+						break;
+			case 6 : System.out.println("Thank you for using banking systems");
+						sc.close();
+						System.exit(0);
+			default :
+				System.out.println("Enter Valid Input");
+			}
+		}
+		
+		
+//		rbi.createAccount();
+//		
+//		rbi.displayAllDetails();
+//		
+//		rbi.depositeMoney();
+//		
+//		rbi.withdrawal();
+//		
+//		rbi.balanceCheck();
+
+	}
+
+}
+
